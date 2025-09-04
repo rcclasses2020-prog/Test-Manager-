@@ -1,0 +1,1 @@
+document.getElementById('root').innerHTML = "<h2>Test Series Manager Build Ready</h2><p>Please run full React build locally for complete functionality.</p>";
